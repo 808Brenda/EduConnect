@@ -1,20 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/9059fe7d-48f7-4dfd-9123-15f1210c35bd
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   `npm run dev`  
+Full-stack online learning platform (MERN) where instructors create and manage courses, and students browse, enroll, and leave reviews. Built with React, Node.js/Express, and MongoDB, featuring JWT authentication, role-based access control, and a layered backend architecture (routes → controllers → services).
