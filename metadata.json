@@ -1,0 +1,6 @@
+{
+  "name": "EduConnect",
+  "description": "Full-stack online learning platform for instructors and students to create, discover, enroll, and review courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
